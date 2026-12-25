@@ -1,0 +1,34 @@
+{
+  "name": "shipwright",
+  "description": "Shipwright and the community skills it routes to, pinned to reviewed commits.",
+  "owner": { "name": "Marcelino" },
+  "plugins": [
+    {
+      "name": "shipwright",
+      "source": "./",
+      "description": "Software engineer workflow that routes each stage of a task to the right skill.",
+      "category": "development"
+    },
+    {
+      "name": "ponytail",
+      "source": { "source": "github", "repo": "DietrichGebert/ponytail", "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67" },
+      "description": "Smallest complete change. By Dietrich Gebert, MIT.",
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "category": "development"
+    },
+    {
+      "name": "security-audit",
+      "source": { "source": "github", "repo": "cloudflare/security-audit-skill", "sha": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f" },
+      "description": "Source-first security audit. By Cloudflare, MIT.",
+      "homepage": "https://github.com/cloudflare/security-audit-skill",
+      "category": "security"
+    },
+    {
+      "name": "impeccable",
+      "source": { "source": "git-subdir", "url": "https://github.com/pbakaus/impeccable.git", "path": "plugin", "sha": "3c761b60f7ef4c27c8254692b7138b63ff9a90df" },
+      "description": "Optional. Deeper frontend design help. By Paul Bakaus, Apache 2.0.",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "category": "design"
+    }
+  ]
+}

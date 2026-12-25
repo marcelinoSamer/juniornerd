@@ -1,0 +1,8 @@
+{
+  "name": "shipwright",
+  "version": "0.1.0",
+  "description": "A software engineer workflow that routes each stage of a task to the right skill: plan, build, secure, break, polish, ship.",
+  "author": { "name": "Marcelino" },
+  "license": "MIT",
+  "dependencies": ["ponytail", "security-audit"]
+}
