@@ -1,6 +1,6 @@
 # Sources
 
-Shipwright started from saved Instagram posts. They were leads, not authorities: rules are rewritten in our own words, and some advice was changed or dropped. Pull requests that replace a post with a primary source are welcome.
+Junior Nerd started from saved Instagram posts. They were leads, not authorities: rules are rewritten in our own words, and some advice was changed or dropped. Pull requests that replace a post with a primary source are welcome.
 
 | Skill | Post | What it contributed |
 |---|---|---|

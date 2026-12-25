@@ -23,8 +23,8 @@
 Test locally from the repo's parent folder:
 
 ```
-claude plugin marketplace add ./shipwright
-claude plugin install shipwright@shipwright
+claude plugin marketplace add ./juniornerd
+claude plugin install juniornerd@juniornerd
 ```
 
 ## Add or update an outside skill

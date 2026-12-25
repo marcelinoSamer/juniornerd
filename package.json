@@ -1,10 +1,10 @@
 {
-  "name": "shipwright-skills",
-  "version": "0.2.0",
-  "description": "Installs Shipwright, a software engineer workflow for Claude Code.",
+  "name": "juniornerd",
+  "version": "0.3.0",
+  "description": "Installs Junior Nerd, a software engineer workflow for Claude Code.",
   "type": "module",
   "bin": {
-    "shipwright-skills": "scripts/install.mjs"
+    "juniornerd": "scripts/install.mjs"
   },
   "files": [
     "scripts/install.mjs"
@@ -14,9 +14,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/marcelinoSamer/shipwright.git"
+    "url": "git+https://github.com/marcelinoSamer/juniornerd.git"
   },
-  "homepage": "https://github.com/marcelinoSamer/shipwright",
+  "homepage": "https://github.com/marcelinoSamer/juniornerd",
   "keywords": [
     "claude-code",
     "agent-skills",

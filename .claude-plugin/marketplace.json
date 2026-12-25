@@ -1,10 +1,10 @@
 {
-  "name": "shipwright",
-  "description": "Shipwright and the community skills it routes to, pinned to reviewed commits.",
+  "name": "juniornerd",
+  "description": "Junior Nerd and the community skills it routes to, pinned to reviewed commits.",
   "owner": { "name": "Marcelino" },
   "plugins": [
     {
-      "name": "shipwright",
+      "name": "juniornerd",
       "source": "./",
       "dependencies": ["ponytail", "security-audit"],
       "description": "Software engineer workflow that routes each stage of a task to the right skill.",

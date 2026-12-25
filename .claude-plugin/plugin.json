@@ -1,12 +1,13 @@
 {
-  "name": "shipwright",
-  "version": "0.2.0",
+  "name": "juniornerd",
+  "displayName": "Junior Nerd",
+  "version": "0.3.0",
   "description": "A software engineer workflow that routes each stage of a task to the right skill: plan, build, secure, break, polish, ship.",
   "author": {
     "name": "Marcelino",
     "url": "https://github.com/marcelinoSamer"
   },
   "license": "MIT",
-  "homepage": "https://github.com/marcelinoSamer/shipwright",
-  "repository": "https://github.com/marcelinoSamer/shipwright"
+  "homepage": "https://github.com/marcelinoSamer/juniornerd",
+  "repository": "https://github.com/marcelinoSamer/juniornerd"
 }

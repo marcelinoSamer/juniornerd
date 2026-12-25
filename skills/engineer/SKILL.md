@@ -30,7 +30,7 @@ Say the size and the stages in one line, then start.
 | Review | Medium and Large | `ponytail-review` | Read your own diff as the person who will be paged for it |
 | Launch | First public release only | `launch` | List what is missing for real users |
 
-Installed as a plugin, skills carry a prefix, such as `shipwright:speed` or `ponytail:ponytail-review`. Use the name in your skill list. Load a skill when its stage starts, not up front.
+Installed as a plugin, skills carry a prefix, such as `juniornerd:speed` or `ponytail:ponytail-review`. Use the name in your skill list. Load a skill when its stage starts, not up front.
 
 ## 3. Cost guard
 
