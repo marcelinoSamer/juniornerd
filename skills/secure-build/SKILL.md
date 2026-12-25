@@ -15,21 +15,26 @@ Start from the entry points this change adds or alters. For each, ask who can ca
 
 ## Input and output
 - Validate type, range, and size on the server, including negative and huge numbers.
-- Use parameterized queries. Never build SQL, shell commands, or file paths by joining strings.
+- Use parameterized queries. Never build SQL, shell commands, or file paths by joining strings, and never run user input as code.
 - Escape on output, and add a content security policy as a second layer.
 - Block requests to internal addresses when the server fetches a URL the user supplied.
-- Uploads: check the real content type and size, rename the file, and serve it from a separate origin.
+- Uploads: require sign-in, cap the size, and allowlist types by reading the file's first bytes. Reject SVG unless you sanitize it. Give the file a random name.
+- Re-encode uploaded images, which strips location data and most hidden content. Keep files in separate storage, private by default.
 - Return only the fields the client needs.
 
 ## Secrets
 - `NEXT_PUBLIC_` and `VITE_` variables ship to the browser. Search the built output for secret key prefixes, not only the source.
 - When a secret leaks, rotating it is the fix. Create the new key, switch to it, then revoke the old one. Cleaning git history alone leaves the key live.
+- Scan git history for secrets, not only the current files.
+- Encrypt especially sensitive fields at rest, with the key stored apart from the data.
 - Report where a secret is. Never print its value.
 
 ## Login
 - Pick by need: server sessions for ordinary web apps, short-lived tokens where services must verify without a shared store, API keys for server to server, passkeys for passwordless. OAuth grants access, and OpenID Connect proves identity.
 - A signed token stays valid until it expires, so plan for revocation.
 - Hash passwords with argon2id or bcrypt. Set cookies to HttpOnly, Secure, and SameSite, and protect cookie-based writes against CSRF.
+- Issue a new session id at login and on any change of privilege. End other sessions after a password change.
+- Offer MFA, and require it for admin accounts.
 - Rate limit by account and by client. Avoid hard account lockouts, because anyone can use them to lock out a real user. Slow down or challenge instead.
 - Under credential stuffing, run a cheap risk check before the expensive password hash.
 
@@ -52,6 +57,7 @@ WHERE show_id = $1 AND remaining > 0;
 
 ## Deployment
 - HTTPS everywhere, debug off, no public storage buckets.
+- Request `/.env`, `/.git/config`, backups, and source maps on the deployed site. None should be served.
 - Never combine a wildcard or reflected CORS origin with credentials.
 - Set `frame-ancestors`, and scan dependencies.
 

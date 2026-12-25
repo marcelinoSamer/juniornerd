@@ -6,6 +6,7 @@
     {
       "name": "shipwright",
       "source": "./",
+      "dependencies": ["ponytail", "security-audit"],
       "description": "Software engineer workflow that routes each stage of a task to the right skill.",
       "category": "development"
     },

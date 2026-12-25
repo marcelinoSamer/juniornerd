@@ -10,7 +10,7 @@ Walk the main journey as a stranger would, from landing to finishing the main ac
 ## Works for visitors
 - Clear main action on the first screen, on mobile too
 - Useful 404 page, form errors, and a confirmation after submitting
-- Working contact details
+- Working contact details, and business details where the law requires them
 
 ## Can be found and shared
 - Unique title and description per page, share image, favicon
@@ -23,6 +23,8 @@ Walk the main journey as a stranger would, from landing to finishing the main ac
 ## Privacy and legal
 You are not a lawyer. Flag these for the owner, and do not invent policy text that describes practices you have not confirmed.
 - Privacy policy that matches the data the code really collects, including third-party scripts
+- Only the data the product needs. Question every form field and tracker that has no use
+- Clear consent on forms, with marketing opt-in separate and unticked
 - Terms, and refund terms if money changes hands
 - Consent before non-essential cookies, where the audience's law requires it
 - A takedown process if users can upload content

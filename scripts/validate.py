@@ -7,16 +7,16 @@ root = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().paren
 errors = []
 
 market = json.loads((root / ".claude-plugin/marketplace.json").read_text())
-plugin = json.loads((root / ".claude-plugin/plugin.json").read_text())
 listed = {p["name"] for p in market["plugins"]}
 
 for p in market["plugins"]:
     if isinstance(p["source"], dict) and not re.fullmatch(r"[0-9a-f]{40}", p["source"].get("sha", "")):
         errors.append(f"marketplace: {p['name']} needs a full 40-character sha")
-for d in plugin.get("dependencies", []):
+deps = [d for p in market["plugins"] for d in p.get("dependencies", [])]
+for d in deps:
     name = d if isinstance(d, str) else d["name"]
     if name not in listed:
-        errors.append(f"plugin.json: dependency {name} is not in marketplace.json")
+        errors.append(f"marketplace: dependency {name} is not in marketplace.json")
 
 router = (root / "skills/engineer/SKILL.md").read_text()
 skills = sorted((root / "skills").iterdir())

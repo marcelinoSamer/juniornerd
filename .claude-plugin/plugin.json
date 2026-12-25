@@ -1,8 +1,12 @@
 {
   "name": "shipwright",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A software engineer workflow that routes each stage of a task to the right skill: plan, build, secure, break, polish, ship.",
-  "author": { "name": "Marcelino" },
+  "author": {
+    "name": "Marcelino",
+    "url": "https://github.com/marcelinoSamer"
+  },
   "license": "MIT",
-  "dependencies": ["ponytail", "security-audit"]
+  "homepage": "https://github.com/marcelinoSamer/shipwright",
+  "repository": "https://github.com/marcelinoSamer/shipwright"
 }

@@ -10,11 +10,16 @@ The project's design system wins over everything here. If `impeccable` is instal
 ## Every screen
 - One primary action, in a consistent place.
 - Design loading, empty, error, and success, not only the full state. An empty state says what to do next.
-- Give feedback within about 400 ms, even if the work takes longer.
+- Every control reacts to a press within about 100 ms, even if the work takes longer. Aim to show a result within about 400 ms.
+- For long waits, show real progress. Show time left only if you can estimate it.
+- Update optimistically only when failure is rare and easy to undo. Roll back visibly if the server refuses. Never do this for payments.
+- Show the common options first and keep the rest one step away.
 - Follow platform conventions for navigation. Unusual patterns need a reason beyond looking different.
 
 ## Forms
 - Labels sit above inputs. A placeholder is not a label.
+- Validate a field when the user leaves it, not on every keystroke.
+- Accept messy input, such as spaces in a phone or card number, and clean it up yourself.
 - Errors say how to fix the problem and are linked to the field.
 - Explain why a button is disabled, or leave it enabled and validate on submit.
 - Show the step count in multi-step flows, and keep what the user typed.

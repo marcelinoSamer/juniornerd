@@ -1,0 +1,27 @@
+{
+  "name": "shipwright-skills",
+  "version": "0.2.0",
+  "description": "Installs Shipwright, a software engineer workflow for Claude Code.",
+  "type": "module",
+  "bin": {
+    "shipwright-skills": "scripts/install.mjs"
+  },
+  "files": [
+    "scripts/install.mjs"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcelinoSamer/shipwright.git"
+  },
+  "homepage": "https://github.com/marcelinoSamer/shipwright",
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "skills"
+  ],
+  "author": "Marcelino",
+  "license": "MIT"
+}

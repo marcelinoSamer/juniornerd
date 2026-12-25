@@ -7,7 +7,7 @@ A software engineer workflow for Claude Code. One skill sizes your task, then ca
 **Claude Code plugin** (installs Ponytail and Cloudflare's security audit too):
 
 ```
-/plugin marketplace add YOUR_USERNAME/shipwright
+/plugin marketplace add marcelinoSamer/shipwright
 /plugin install shipwright@shipwright
 ```
 
@@ -16,7 +16,7 @@ Already have Ponytail from its own marketplace? Uninstall that copy first, or it
 **Other agents** (Shipwright's own skills only, with built-in fallbacks for the rest):
 
 ```
-npx skills add YOUR_USERNAME/shipwright
+npx skills add marcelinoSamer/shipwright
 ```
 
 ## Use
@@ -43,6 +43,8 @@ Or call one stage directly, such as `/shipwright:break-test`.
 | [impeccable](https://github.com/pbakaus/impeccable) | Paul Bakaus | Apache 2.0 | optional: `/plugin install impeccable@shipwright` |
 
 Outside skills are pinned to a reviewed commit, so an upstream change reaches you only after a pull request here. Ponytail includes hooks that run in every session.
+
+Shipwright itself is instructions only. It has no hooks or servers, and it collects and sends no data. If you add it from Claude's plugin directory instead of this marketplace, the outside skills are not included and Shipwright uses its built-in fallbacks.
 
 ## Contribute
 
