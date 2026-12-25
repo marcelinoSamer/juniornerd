@@ -4,7 +4,13 @@ A software engineer workflow for Claude Code. One skill sizes your task, then ca
 
 ## Install
 
-**Claude Code plugin** (installs Ponytail and Cloudflare's security audit too):
+**Claude Code** (installs Ponytail and Cloudflare's security audit too). From your terminal:
+
+```
+npx shipwright-skills
+```
+
+Or from inside a Claude Code session:
 
 ```
 /plugin marketplace add marcelinoSamer/shipwright
