@@ -41,6 +41,7 @@ Start from the entry points this change adds or alters. For each, ask who can ca
 ## Money and events
 - Compute prices on the server.
 - Verify webhook signatures on the raw body, and handle the same event arriving twice.
+- Limit offers, codes, and free items per person as well as in total.
 - Make payments, coupons, and stock changes idempotent. Check and write in one atomic statement:
 
 ```sql

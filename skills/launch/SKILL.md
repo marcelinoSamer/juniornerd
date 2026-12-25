@@ -5,7 +5,12 @@ description: Pre-launch check for a site or app about to go public for the first
 
 # Launch
 
-Walk the main journey as a stranger would, from landing to finishing the main action. Then check what applies.
+Run the app. Reading the code is not a launch check.
+
+1. **Arrive as a brand-new person with nothing:** no account, no balance, no history, on a phone. Go from landing to finishing the main action using only what the pages offer. Trigger every refusal on the way, such as no money, a taken slot, or a wrong password, and see what the person is shown.
+2. **Fill it up.** Add a few thousand realistic rows, open every list page, and count the queries each one makes. Use `speed` if one grows with the data.
+3. Use `secure-build` on every route, `break-test` on the main action, and `ui-craft` on the main pages.
+4. Then check what applies below.
 
 ## Works for visitors
 - Clear main action on the first screen, on mobile too

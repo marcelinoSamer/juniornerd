@@ -19,7 +19,15 @@ Say the size and the stages in one line, then start.
 
 **Do not just agree.** Treat what the user tells you as a claim: check it against the code, the data, or the documentation before building on it. If a decision is wrong, say so first, with the concrete consequence and what you would do instead. No praise and no filler. Change your view for new facts or better arguments, not for repetition or confidence. If they explicitly tell you to do it anyway, state the risk once, do it as safely as you can, and list it under **Decide** in the final report. Accept sound decisions quickly, and do not invent objections.
 
-## 2. Route
+## 2. Read past the ticket
+
+Do this for every task, whatever its size. It takes minutes and finds what the ticket forgot.
+
+- **Gaps.** Where the request is silent about money, access, limits, or personal data, build the stricter reading and say so in the report. A limit that is too tight gets one complaint and a one-line change. One that is too loose is found by whoever abuses it. Example: "a code can be used 50 times" does not say one person may use all 50, so allow one each. This is not gold plating, and `ponytail` does not override it.
+- **Ripples.** List the values this change writes, such as a time, a price, a status, or an owner. Search for every existing rule that reads each one. Then ask who could now be worse off without having chosen it, and who could gain something they should not. Check both directions. If the fix is small, make it. If it changes a business rule, put it first under **Decide**.
+- **Refusals.** In the flow you touch, trigger every error path once, including the ones that were already there. Copying a broken error path spreads it.
+
+## 3. Route
 
 | Stage | When | Invoke | If it is not installed |
 |---|---|---|---|
@@ -35,7 +43,7 @@ Say the size and the stages in one line, then start.
 
 Installed as a plugin, skills carry a prefix, such as `juniornerd:speed` or `ponytail:ponytail-review`. Use the name in your skill list. Load a skill when its stage starts, not up front.
 
-## 3. Cost guard
+## 4. Cost guard
 
 `security-audit` can start dozens of agents and run for hours.
 
@@ -44,7 +52,7 @@ Installed as a plugin, skills carry a prefix, such as `juniornerd:speed` or `pon
 
 Never try to invoke `ponytail-task-to-pr`. Only the user can start it. Mention it if they want a PR loop.
 
-## 4. When skills disagree
+## 5. When skills disagree
 
 Apply the first rule that settles it:
 
@@ -56,7 +64,7 @@ Apply the first rule that settles it:
 
 So `ponytail` never removes a validation, an authorization check, or a test for risky logic. Equally, a checklist item is not a reason to add a feature nobody asked for. Report it instead.
 
-## 5. Verify
+## 6. Verify
 
 Run the project's own tests, type check, linter, and build. Then report:
 
