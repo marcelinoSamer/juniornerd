@@ -31,9 +31,12 @@ Read the brief, code, schema, and documents. Say in under 100 words what the bus
 
 ## 2. Ask, but not much
 
+- **First, what could kill the project.** Can an existing product do this? Which country, and does the payment provider or other key service work there? Look up what you can. If buying might win, say so and stop until the owner decides; do not design a system they may not need.
 - Ask only when a different answer would change the design. At most two rounds of four. Payments, health, or legal data can earn a third.
 - Use plain business language, so a non-technical owner can answer: "Two people pay for the last seat in the same second. Who gets it?"
-- Give your recommended answer with each question, so "yes" is enough.
+- For a decision, give your recommended answer, so "yes" is enough. For a fact, such as a country, a number, or what they have already tried, never recommend an answer. Ask for it as plain text, precisely enough that one reply settles it.
+- Show the cost behind a choice: "Online payment means expiring holds, late payments, and refunds. Still want it in version 1?"
+- Do not hold back what is already settled. If a fix does not depend on an answer, give it now.
 - Judge each answer before asking the next round.
 - After that, mark what is unknown as an assumption and design. Do not stall.
 
@@ -66,6 +69,8 @@ For each flow with money, identity, or private data, one line each:
 - What if it stops halfway, or runs twice?
 - Who can see whose data, and what stops them?
 
+Then run each business rule from the other side. What if staff or the business trigger it, not the customer? Is the result still fair? Where two rules meet, such as a price change halfway through a booking or a deadline that has already passed when someone books, state what happens.
+
 ## 6. Write it down
 
 Save to `docs/architecture.md`, or where the repo keeps such documents. Two pages at most:
@@ -73,11 +78,12 @@ Save to `docs/architecture.md`, or where the repo keeps such documents. Two page
 1. Goal and how success is measured
 2. Rules and guarantees table
 3. The design, one diagram, and the runner-up with why it lost
-4. Main data and which module owns it
+4. Main tables, with the exact constraint for each rule that must never break, and how time zones are handled if time matters
 5. Abuse and failure answers
 6. Assumptions, riskiest first, and the cheapest way to test each
 7. Risks the owner accepted
 8. What you left out, and the measurable sign that it is time to add it
+9. Build order: the first step is the smallest thing they can really use, and the tests to write first
 
 Settle only what is expensive to change later. Leave the rest to the build.
 

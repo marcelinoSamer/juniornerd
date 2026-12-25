@@ -1,7 +1,7 @@
 {
   "name": "juniornerd",
   "displayName": "Junior Nerd",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "A software engineer workflow that routes each stage of a task to the right skill: design, plan, build, secure, break, polish, ship.",
   "author": {
     "name": "Marcelino",
