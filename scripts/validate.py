@@ -32,6 +32,9 @@ for folder in skills:
         errors.append(f"{folder.name}: name must match the folder")
     if not 40 <= len(meta.get("description", "")) <= 1024:
         errors.append(f"{folder.name}: description must be 40 to 1024 characters")
+    for link in re.findall(r"\]\((?!https?:)([^)#]+)\)", text):
+        if not (folder / link).is_file():
+            errors.append(f"{folder.name}: broken link {link}")
     if len(text.splitlines()) > 150:
         errors.append(f"{folder.name}: over 150 lines")
     if folder.name != "engineer" and f"`{folder.name}`" not in router:

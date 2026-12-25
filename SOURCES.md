@@ -28,6 +28,15 @@ Junior Nerd started from saved Instagram posts. They were leads, not authorities
 | launch | [DbuAHk8S4hR](https://www.instagram.com/reel/DbuAHk8S4hR/) | Terms and takedown process |
 | launch | [DcYmYNYtFPM](https://www.instagram.com/reel/DcYmYNYtFPM/) | Deleting data that is in backups |
 
+## Other skills we learned from
+
+`architect` is written in our own words, apart from the two reference files below. These shaped it:
+
+- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD): marked assumptions, and settling only what separately built parts could get wrong
+- [The System Design Primer](https://github.com/donnemartin/system-design-primer) by Donne Martin (CC BY 4.0) and [java-design-patterns](https://github.com/iluwatar/java-design-patterns) by Ilkka Seppälä (MIT): included as reference files, with their own notices
+- [Matt Pocock's skills](https://github.com/mattpocock/skills): interviewing in rounds with a recommended answer
+- [architect](https://github.com/yao147258/architect) by yao147258: every added component needs a number behind it
+
 ## Changed or left out
 - **Account lockouts.** Two posts recommend them and one explains how attackers abuse them. We use rate limits and challenges.
 - **A progress bar that starts partly full, and hardcoded status messages.** Both misreport what the app is doing.

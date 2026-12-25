@@ -1,6 +1,6 @@
 # Junior Nerd
 
-A software engineer workflow for Claude Code. One skill sizes your task, then calls the right specialist skill at each stage: plan, build, secure, break, polish, ship.
+A software engineer workflow for Claude Code. One skill sizes your task, then calls the right specialist skill at each stage: design, plan, build, secure, break, polish, ship.
 
 ## Install
 
@@ -36,6 +36,7 @@ Or call one stage directly, such as `/juniornerd:break-test`.
 | Skill | What it does |
 |---|---|
 | `engineer` | Sizes the task, routes each stage, settles conflicts between skills |
+| `architect` | Interviews you, challenges your answers, and turns business rules into a system design |
 | `secure-build` | Security rules for the code being written |
 | `break-test` | Tests beyond the happy path and gives a ship or no-ship call |
 | `ui-craft` | Interface, form, accessibility, and motion rules |
@@ -55,3 +56,7 @@ Junior Nerd itself is instructions only. It has no hooks or servers, and it coll
 ## Contribute
 
 Rules are open to change by pull request. See [CONTRIBUTING.md](CONTRIBUTING.md). Ideas behind the rules are credited in [SOURCES.md](SOURCES.md).
+
+## License
+
+MIT, except `skills/architect/references/system-design-primer.md` (CC BY 4.0, Donne Martin). `design-patterns.md` in the same folder is MIT, copyright Ilkka Seppälä. Each file carries its own notice.
